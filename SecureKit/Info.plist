@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIAppFonts</key>
+	<array>
+		<string>JetBrainsMono-Regular.ttf</string>
+		<string>JetBrainsMono-Bold.ttf</string>
+		<string>Orbitron-Regular.ttf</string>
+		<string>Orbitron-Bold.ttf</string>
+		<string>Orbitron-Black.ttf</string>
+		<string>Inter_18pt-Regular.ttf</string>
+		<string>Inter_18pt-Medium.ttf</string>
+		<string>Inter_18pt-SemiBold.ttf</string>
+	</array>
+	<key>NSFaceIDUsageDescription</key>
+	<string>SecureKit uses Face ID to unlock your vault securely.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>SecureKit needs camera access to scan QR codes for quick login imports.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>SecureKit may use the microphone for voice-based password entry verification.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>SecureKit needs photo library access to save exported QR codes.</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+</dict>
+</plist>
